@@ -5,4 +5,4 @@
 - 8 БВС-лидеров
 - 32 БВС-агента
 
-![alt text](st_hgnn_predictions_run_43-1.gif)
+![alt text](st_hgnn_predictions_run_43.gif)
